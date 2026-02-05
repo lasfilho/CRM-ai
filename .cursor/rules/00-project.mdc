@@ -1,0 +1,4 @@
+---
+alwaysApply: true
+“Siga /docs/*.md; mudanças pequenas; sempre build/test”.
+---

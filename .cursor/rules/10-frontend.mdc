@@ -1,0 +1,4 @@
+---
+alwaysApply: true
+(Auto Attached frontend/**): stack fixa do front (Vite/React/TS/Tailwind/shadcn, TanStack Query, RHF+Zod, PWA online-first)
+---

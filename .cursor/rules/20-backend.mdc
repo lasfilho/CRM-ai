@@ -1,0 +1,4 @@
+---
+alwaysApply: true
+(Auto Attached backend/**): stack fixa do back (.NET, EF Core) + “seguir /docs/API_CONTRACTS.md”
+---
